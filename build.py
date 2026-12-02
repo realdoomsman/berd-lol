@@ -168,7 +168,8 @@ def gallery(section):
         if kit_zip:
             copy(kit_zip, dest / kit_zip.name)
             zip_rel = rel(dest / kit_zip.name)
-            (dest / "berd-stickers.zip").unlink(missing_ok=True)
+            if kit_zip.name != "berd-stickers.zip":  # drop a zip an earlier build made itself
+                (dest / "berd-stickers.zip").unlink(missing_ok=True)
         else:  # no pack in the kit: zip the sticker files themselves
             z = dest / "berd-stickers.zip"
             srcs = [folder / i["file"] for i in out]

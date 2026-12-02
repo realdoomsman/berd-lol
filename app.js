@@ -418,12 +418,12 @@ function activate(n) {
 let exeN = 0;
 function berdExe() {
   closeMenus();
-  const msgs = ["berd.exe cannot fly.", "berd.exe still cannot fly.", "berd.exe has not flown since 2001.\nhe doesn't need to.", "berd no fly. berd stand."];
-  dialog("berd.exe", msgs[Math.min(exeN++, msgs.length - 1)]);
+  const msgs = ["berd.exe is already running.\nsince 2001.", "berd.exe is still running.\nevery other narrative has closed.", "berd.exe uptime: 25 years.\nthe word stays.", "have u heard?\nberd is the word."];
+  dialog("berd.exe", msgs[Math.min(exeN++, msgs.length - 1)], exeN === 1 ? "i-err" : "i-info");
 }
 
 // ------------------------------------------------------------------ berd on the hill
-const LINES = ["berd.", "have u heard?", "berd is the word.", "berd no fly. berd stand.", "heard.", "still standing on the hill.", "low poly, high conviction."];
+const LINES = ["berd.", "have u heard?", "berd is the word.", "the word stays.", "heard.", "still standing on the hill.", "low poly, high conviction.", "everybody's hearing it."];
 let sayT, sayI = 0;
 function say(text) {
   const s = $("#say");
@@ -467,7 +467,7 @@ for (const b of $$("[data-exe]", menu)) b.addEventListener("click", berdExe);
 for (const a of $$("a", menu)) a.addEventListener("click", closeMenus);
 $("[data-heard]", menu).addEventListener("click", () => { closeMenus(); balloon(); });
 $("[data-logoff]", menu).addEventListener("click", () => { closeMenus(); dialog("log off", "nowhere to log off to.\nthis is the default hill.", "i-info"); });
-$("[data-turnoff]", menu).addEventListener("click", () => { closeMenus(); dialog("turn off", "berd cannot be turned off.\nberd stand."); });
+$("[data-turnoff]", menu).addEventListener("click", () => { closeMenus(); dialog("turn off", "berd doesn't turn off.\nstill standing on the hill.", "i-info"); });
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;
   if (!menu.hidden || !ctx.hidden || drop) { closeMenus(); return; }
@@ -513,7 +513,7 @@ ctx.addEventListener("click", (e) => {
   ctx.hidden = true;
   const a = b.dataset.ctx;
   if (a === "new") dialog("new word", "there is no new word.\nberd is the word.", "i-info");
-  else if (a === "props") dialog("display properties", "wallpaper: the default hill\nresident: berd\nsince: 2001\nthis cannot be changed.", "i-info");
+  else if (a === "props") dialog("display properties", "wallpaper: the default hill\nresident: berd\nsince: 2001\nstatus: still standing.", "i-info");
   else if (a === "arrange") toast("icons arranged. berd stayed where he was.");
   else if (a === "refresh") { toast("refreshed. same hill. same berd."); say("berd."); }
 });
