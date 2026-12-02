@@ -311,6 +311,7 @@ function open(id) {
     wins.set(w.id, { node: w, task });
     OPENED[id]?.(w);
     sound("open");
+    $("#balloon").hidden = true;
     fx(w, [{ opacity: 0, scale: ".94" }, { opacity: 1, scale: "1" }], 150);
   } else if (w.classList.contains("min")) {
     restore(w);
@@ -697,7 +698,7 @@ const Paint = (() => {
     S.sel = 0;
     wire();
     syncUi();
-    status("drag berd to move him. corner handle = size + tilt.");
+    status("drag berd to move him. round handle = size + tilt.");
     try { await document.fonts.load('80px "berd impact"'); } catch { /* falls back to the stack */ }
     draw();
   }

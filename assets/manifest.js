@@ -8,14 +8,14 @@ window.BERD = {
   "t-pfp": "assets/brand/t-pfp.webp",
   "t-banner": "assets/brand/t-banner.webp",
   "t-hill": "assets/brand/t-hill.webp",
-  "berd": "assets/brand/berd.webp",
   "bliss": "assets/brand/bliss.jpg",
-  "head": "assets/brand/head.png",
-  "wall-1600": "assets/brand/wall-1600.jpg",
-  "wall-800": "assets/brand/wall-800.jpg",
   "berd-word": "assets/brand/berd-word.png",
+  "tile": "assets/brand/tile.jpg",
+  "wall-1600": "assets/brand/wall-1600.jpg",
+  "berd": "assets/brand/berd.webp",
+  "wall-800": "assets/brand/wall-800.jpg",
   "og-1200x630": "assets/brand/og-1200x630.jpg",
-  "tile": "assets/brand/tile.jpg"
+  "head": "assets/brand/head.png"
  },
  "memes": [
   {
@@ -123,7 +123,7 @@ window.BERD = {
    "w": 1080,
    "h": 1080,
    "title": "still standing on the hill",
-   "alt": "a red candle chart going down. berd is standing on top of one of the candles. caption: red day. still standing on the hill.",
+   "alt": "red candles falling down a dark chart and into the default hill. berd stands on the hill in front of them. caption: red day. still standing on the hill.",
    "caption": "still standing on the hill.",
    "thumb": "assets/memes/t/10_red_day.webp",
    "view": "assets/memes/v/10_red_day.webp"
@@ -343,6 +343,116 @@ window.BERD = {
    "caption": "berd tried to fly once.",
    "thumb": "assets/memes/t/30_tried_to_fly.webp",
    "view": "assets/memes/v/30_tried_to_fly.webp"
+  },
+  {
+   "src": "assets/memes/31_can_cant.png",
+   "file": "31_can_cant.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "things berd can do",
+   "alt": "two lists next to berd on the hill. things berd can do: stand, be the word, stand again. things berd can't do: fly.",
+   "caption": "things berd can do / things berd can't do",
+   "thumb": "assets/memes/t/31_can_cant.webp",
+   "view": "assets/memes/v/31_can_cant.webp"
+  },
+  {
+   "src": "assets/memes/32_task_manager.png",
+   "file": "32_task_manager.png",
+   "w": 1080,
+   "h": 1350,
+   "title": "not responding",
+   "alt": "an old task manager window. next_narrative.exe: not responding. new_meta.exe: not responding. next_ticker.exe: not responding. berd.exe: running.",
+   "caption": "every narrative stops responding eventually.",
+   "thumb": "assets/memes/t/32_task_manager.webp",
+   "view": "assets/memes/v/32_task_manager.webp"
+  },
+  {
+   "src": "assets/memes/33_the_boys.png",
+   "file": "33_the_boys.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "me and the boys",
+   "alt": "four berds standing in a row on the default hill. three face one way, the last one faces the other.",
+   "caption": "me and the boys on the default hill",
+   "thumb": "assets/memes/t/33_the_boys.webp",
+   "view": "assets/memes/v/33_the_boys.webp"
+  },
+  {
+   "src": "assets/memes/34_turn_off.png",
+   "file": "34_turn_off.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "turn off berd?",
+   "alt": "an old turn off computer screen, titled turn off berd? the three buttons say stand, stand and stand.",
+   "caption": "turn off berd?",
+   "thumb": "assets/memes/t/34_turn_off.webp",
+   "view": "assets/memes/v/34_turn_off.webp"
+  },
+  {
+   "src": "assets/memes/35_recycle_bin.png",
+   "file": "35_recycle_bin.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "where narratives go",
+   "alt": "an old recycle bin window full of files: new narrative, new meta, next ticker, this one fr, narrative v2. berd stands on the hill next to it.",
+   "caption": "where the narratives go.",
+   "thumb": "assets/memes/t/35_recycle_bin.webp",
+   "view": "assets/memes/v/35_recycle_bin.webp"
+  },
+  {
+   "src": "assets/memes/36_searching.png",
+   "file": "36_searching.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "looking for the next word",
+   "alt": "an old progress dialog: looking for the next word... the bar is full. found: berd. it was already here.",
+   "caption": "looking for the next word...",
+   "thumb": "assets/memes/t/36_searching.webp",
+   "view": "assets/memes/v/36_searching.webp"
+  },
+  {
+   "src": "assets/memes/37_from_far.png",
+   "file": "37_from_far.png",
+   "w": 1080,
+   "h": 1350,
+   "title": "from far away",
+   "alt": "a wide shot of the default hill with a tiny berd standing in the middle of it.",
+   "caption": "berd from far away. still standing.",
+   "thumb": "assets/memes/t/37_from_far.webp",
+   "view": "assets/memes/v/37_from_far.webp"
+  },
+  {
+   "src": "assets/memes/38_heard_heard.png",
+   "file": "38_heard_heard.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "have u heard? / heard.",
+   "alt": "two berds facing each other on the hill. labels: have u heard? and heard.",
+   "caption": "have u heard?\nheard.",
+   "thumb": "assets/memes/t/38_heard_heard.webp",
+   "view": "assets/memes/v/38_heard_heard.webp"
+  },
+  {
+   "src": "assets/memes/39_waiting.png",
+   "file": "39_waiting.png",
+   "w": 1080,
+   "h": 1350,
+   "title": "waiting for a better word",
+   "alt": "three panels of berd on the hill: morning, evening, night. same berd, same spot. caption: waiting for a better word.",
+   "caption": "waiting for a better word.",
+   "thumb": "assets/memes/t/39_waiting.webp",
+   "view": "assets/memes/v/39_waiting.webp"
+  },
+  {
+   "src": "assets/memes/40_the_word.png",
+   "file": "40_the_word.png",
+   "w": 1080,
+   "h": 1080,
+   "title": "the word",
+   "alt": "lots of faded words floating over the hill: new narrative, new meta, next ticker, v2, this one fr. in the middle, big and white: berd. berd stands under it.",
+   "caption": "the word.",
+   "thumb": "assets/memes/t/40_the_word.webp",
+   "view": "assets/memes/v/40_the_word.webp"
   }
  ],
  "reactions": [
@@ -413,6 +523,17 @@ window.BERD = {
    "view": "assets/reactions/v/06_low_poly.webp"
   },
   {
+   "src": "assets/reactions/07_default_hill.png",
+   "file": "07_default_hill.png",
+   "w": 1000,
+   "h": 1000,
+   "title": "default hill.",
+   "alt": "berd on the default hill with the words default hill.",
+   "caption": "default hill.",
+   "thumb": "assets/reactions/t/07_default_hill.webp",
+   "view": "assets/reactions/v/07_default_hill.webp"
+  },
+  {
    "src": "assets/reactions/08_have_u_heard.png",
    "file": "08_have_u_heard.png",
    "w": 1000,
@@ -431,7 +552,8 @@ window.BERD = {
    "title": "berd is the word.",
    "alt": "berd on the hill. caption: berd is the word.",
    "caption": "berd is the word.",
-   "thumb": "assets/reactions/t/09_berd_is_the_word.webp"
+   "thumb": "assets/reactions/t/09_berd_is_the_word.webp",
+   "view": "assets/reactions/v/09_berd_is_the_word.webp"
   },
   {
    "src": "assets/reactions/10_still_standing.png",
