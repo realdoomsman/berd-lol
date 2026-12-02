@@ -27,6 +27,8 @@ body {
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 img, svg { display: block; }
+img, a, .icon, .stand { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; }
+img { user-select: none; -webkit-user-select: none; }
 a { color: #0033cc; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

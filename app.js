@@ -18,6 +18,7 @@ const desk = $("#desktop");
 
 function el(tag, attrs = {}, kids = []) {
   const n = document.createElement(tag);
+  if (tag === "img") n.draggable = false;
   for (const [k, v] of Object.entries(attrs)) {
     if (v == null || v === false) continue;
     if (k === "text") n.textContent = v;
@@ -1103,6 +1104,10 @@ function boot() {
 
 $("#snd").addEventListener("click", () => setSound(!soundOn));
 setSound(soundOn, true);
+// nothing on the desktop is a draggable picture or link (no browser ghost image). pointer-driven moves
+// (window title bars, berd paint canvas) don't use html drag and drop, so they keep working.
+for (const i of $$("img")) i.draggable = false;
+document.addEventListener("dragstart", (e) => e.preventDefault());
 applyConfig();
 wireIcons();
 boot();
