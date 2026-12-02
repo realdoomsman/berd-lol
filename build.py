@@ -14,6 +14,7 @@ set the links once the coin is live (rewrites the CONFIG block at the top of app
     python build.py --x https://x.com/BerdSoll --telegram https://t.me/...
 """
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -335,6 +336,15 @@ def args():
         set_config(up)
 
 
+def stamp():
+    """?v=<content hash> on the css/js links in index.html so a push shows up right away, not after pages' cache."""
+    page = SITE / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for name in ("style.css", "app.js", "assets/manifest.js"):
+        v = hashlib.md5((SITE / name).read_bytes()).hexdigest()[:8]
+        html = re.sub(rf'(["\']){re.escape(name)}(\?v=[0-9a-f]*)?(["\'])', rf"\g<1>{name}?v={v}\g<3>", html)
+    page.write_text(html, encoding="utf-8")
+
 def main():
     args()
     ASSETS.mkdir(exist_ok=True)
@@ -348,6 +358,7 @@ def main():
         json.dumps(data, indent=1, ensure_ascii=False) + ";\n"
     (ASSETS / "manifest.js").write_text(js, encoding="utf-8")
     print("built assets/manifest.js:", ", ".join(f"{k} {len(v) if isinstance(v, (list, dict)) else repr(v)}" for k, v in data.items()))
+    stamp()
 
 
 if __name__ == "__main__":
