@@ -1,0 +1,14 @@
+{
+  "name": "berd ($BERD)",
+  "short_name": "berd",
+  "description": "have u heard? berd is the word.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3a6ea5",
+  "theme_color": "#245edb",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
