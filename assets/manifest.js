@@ -8,14 +8,14 @@ window.BERD = {
   "t-pfp": "assets/brand/t-pfp.webp",
   "t-banner": "assets/brand/t-banner.webp",
   "t-hill": "assets/brand/t-hill.webp",
+  "tile": "assets/brand/tile.jpg",
+  "berd": "assets/brand/berd.webp",
   "head": "assets/brand/head.png",
   "bliss": "assets/brand/bliss.jpg",
-  "og-1200x630": "assets/brand/og-1200x630.jpg",
   "berd-word": "assets/brand/berd-word.png",
-  "wall-800": "assets/brand/wall-800.jpg",
   "wall-1600": "assets/brand/wall-1600.jpg",
-  "berd": "assets/brand/berd.webp",
-  "tile": "assets/brand/tile.jpg"
+  "og-1200x630": "assets/brand/og-1200x630.jpg",
+  "wall-800": "assets/brand/wall-800.jpg"
  },
  "memes": [
   {
@@ -56,9 +56,9 @@ window.BERD = {
    "file": "04_no_fly.png",
    "w": 1080,
    "h": 1080,
-   "title": "berd no fly. berd stand.",
-   "alt": "berd standing on the default hill. caption: berd no fly. berd stand.",
-   "caption": "wen moon? berd no fly. berd stand.",
+   "title": "berd stand. everybody else left.",
+   "alt": "berd standing on the default hill. caption: everybody else left. berd stand.",
+   "caption": "wen moon? berd stand. everybody else left.",
    "thumb": "assets/memes/t/04_no_fly.webp",
    "view": "assets/memes/v/04_no_fly.webp"
   },
@@ -67,9 +67,9 @@ window.BERD = {
    "file": "05_cannot_fly.png",
    "w": 1080,
    "h": 1080,
-   "title": "berd.exe cannot fly",
-   "alt": "an old desktop error dialog over the default hill: berd.exe cannot fly. berd will continue standing. [OK]. berd stands below it.",
-   "caption": "berd.exe cannot fly.",
+   "title": "berd.exe is still running",
+   "alt": "an old desktop dialog over the default hill: berd.exe is still running. every other narrative has stopped responding. [OK]. berd stands below it.",
+   "caption": "berd.exe is still running.",
    "thumb": "assets/memes/t/05_cannot_fly.webp",
    "view": "assets/memes/v/05_cannot_fly.webp"
   },
@@ -167,7 +167,7 @@ window.BERD = {
    "w": 1200,
    "h": 1200,
    "title": "berd starter pack",
-   "alt": "starter pack meme: berd, the default hill, an error dialog saying berd.exe cannot fly, a green start button that says berd, 'have u heard?', 'lowercase only', 'zero (0) wings', 'one word'.",
+   "alt": "starter pack meme: berd, the default hill, a dialog saying berd.exe is still running, a green start button that says berd, 'have u heard?', 'lowercase only', 'one (1) hill', 'one word', 'low poly. high conviction.'",
    "caption": "the berd starter pack",
    "thumb": "assets/memes/t/14_starter_pack.webp"
   },
@@ -177,7 +177,7 @@ window.BERD = {
    "w": 1080,
    "h": 1350,
    "title": "the berd iceberg",
-   "alt": "iceberg meme. above water: the bird is the word. going down: berd is the word, berd has been on the default hill since 2001, berd can't fly, berd doesn't need to fly, the word never changed, there is no next word. berd stands on the tip.",
+   "alt": "iceberg meme. above water: the bird is the word. going down: berd is the word, berd has been on the default hill since 2001, berd outlasted every narrative, everybody's hearing it, the word never changed, there is no next word. berd stands on the tip.",
    "caption": "the berd iceberg",
    "thumb": "assets/memes/t/15_iceberg.webp",
    "view": "assets/memes/v/15_iceberg.webp"
@@ -296,8 +296,8 @@ window.BERD = {
    "w": 1080,
    "h": 1080,
    "title": "the default hill",
-   "alt": "lots of berds standing on the default hill, all facing different ways, none flying.",
-   "caption": "the default hill. nobody flying.",
+   "alt": "lots of berds standing together on the default hill. caption: the default hill.",
+   "caption": "the default hill. everybody's heard.",
    "thumb": "assets/memes/t/26_crowded.webp",
    "view": "assets/memes/v/26_crowded.webp"
   },
@@ -307,7 +307,7 @@ window.BERD = {
    "w": 1080,
    "h": 1080,
    "title": "greentext (meme)",
-   "alt": "a fake imageboard post, clearly stamped 'meme. not a real post.': be me, new narrative every morning, it's old by lunch, see a low poly bird standing on a hill, he's not doing anything, he's been doing nothing since 2001, have i heard?, i have now.",
+   "alt": "a fake imageboard post, clearly stamped 'meme. not a real post.': be me, new narrative every morning, ape it, it's old by lunch, see a low poly bird standing on a hill, every narrative i chased this year is gone, he's still standing there, have u heard?, i have now.",
    "caption": ">be me\n>have i heard?\n>i have now",
    "thumb": "assets/memes/t/27_greentext.webp"
   },
@@ -317,7 +317,7 @@ window.BERD = {
    "w": 1080,
    "h": 1080,
    "title": "roadmap.txt",
-   "alt": "a notepad window titled roadmap.txt: phase 1: stand. phase 2: stand. phase 3: still standing. flying: no. berd stands next to it.",
+   "alt": "a notepad window titled roadmap.txt: phase 1: stand. phase 2: outlast every narrative. phase 3: still standing. everybody: heard. berd stands next to it.",
    "caption": "roadmap",
    "thumb": "assets/memes/t/28_roadmap.webp",
    "view": "assets/memes/v/28_roadmap.webp"
@@ -338,9 +338,9 @@ window.BERD = {
    "file": "30_tried_to_fly.png",
    "w": 1080,
    "h": 1350,
-   "title": "berd tried to fly once",
-   "alt": "two panels. top: berd leaning forward at the edge of the hill, captioned berd tried to fly once. bottom: berd face down in the grass, captioned berd no fly. berd stand.",
-   "caption": "berd tried to fly once.",
+   "title": "gone by tomorrow / still standing",
+   "alt": "two panels. top: the empty default hill, captioned the next narrative: gone by tomorrow. bottom: berd standing on the same hill, captioned berd: still standing. 25 years.",
+   "caption": "the next narrative: gone by tomorrow.\nberd: still standing. 25 years.",
    "thumb": "assets/memes/t/30_tried_to_fly.webp",
    "view": "assets/memes/v/30_tried_to_fly.webp"
   },
@@ -350,8 +350,8 @@ window.BERD = {
    "w": 1080,
    "h": 1080,
    "title": "things berd can do",
-   "alt": "two lists next to berd on the hill. things berd can do: stand, be the word, stand again. things berd can't do: fly.",
-   "caption": "things berd can do / things berd can't do",
+   "alt": "two lists next to berd on the hill. things berd can do: stand, be the word, outlast every narrative. things the next narrative can do: leave.",
+   "caption": "things berd can do / things the next narrative can do",
    "thumb": "assets/memes/t/31_can_cant.webp",
    "view": "assets/memes/v/31_can_cant.webp"
   },
@@ -437,9 +437,9 @@ window.BERD = {
    "file": "39_waiting.png",
    "w": 1080,
    "h": 1350,
-   "title": "waiting for a better word",
-   "alt": "three panels of berd on the hill: morning, evening, night. same berd, same spot. caption: waiting for a better word.",
-   "caption": "waiting for a better word.",
+   "title": "morning. evening. 3am. still the word.",
+   "alt": "three panels of berd on the hill: morning, evening, 3am. same berd, same spot. caption: morning. evening. 3am. still the word.",
+   "caption": "morning. evening. 3am. still the word.",
    "thumb": "assets/memes/t/39_waiting.webp",
    "view": "assets/memes/v/39_waiting.webp"
   },
@@ -505,9 +505,9 @@ window.BERD = {
    "file": "05_berd_no_fly.png",
    "w": 1000,
    "h": 1000,
-   "title": "berd no fly",
-   "alt": "berd on the hill. caption: berd no fly.",
-   "caption": "berd no fly",
+   "title": "berd stand. everybody else left.",
+   "alt": "berd on the hill. caption: berd stand. everybody else left.",
+   "caption": "berd stand. everybody else left.",
    "thumb": "assets/reactions/t/05_berd_no_fly.webp",
    "view": "assets/reactions/v/05_berd_no_fly.webp"
   },
@@ -806,9 +806,9 @@ window.BERD = {
    "file": "06_berd_no_fly.png",
    "w": 512,
    "h": 512,
-   "title": "berd no fly.",
-   "alt": "transparent sticker of berd with the text 'berd no fly.'",
-   "caption": "berd no fly.",
+   "title": "everybody else left.",
+   "alt": "transparent sticker of berd with the text 'everybody else left.'",
+   "caption": "everybody else left.",
    "thumb": "assets/stickers/t/06_berd_no_fly.webp"
   },
   {
@@ -946,8 +946,8 @@ window.BERD = {
    "file": "20_cannot_fly.png",
    "w": 512,
    "h": 512,
-   "title": "berd.exe cannot fly",
-   "alt": "transparent sticker of berd (berd.exe cannot fly)",
+   "title": "berd.exe is still running",
+   "alt": "transparent sticker of berd (berd.exe is still running)",
    "caption": "",
    "thumb": "assets/stickers/t/20_cannot_fly.webp"
   }
