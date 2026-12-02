@@ -1,9 +1,9 @@
 // ---- edit these when the coin is live (or: python build.py --ca <mint>) ----
 const CONFIG = {
-  ca: "", // $BERD mint address. empty = "ca: soon" and the buy/chart links stay hidden
+  ca: "ynJ5yaZ1UhfrfyqdjTMoqbrmDzV725k8QqmhtpHpump", // $BERD mint address. empty = "ca: soon" and the buy/chart links stay hidden
   x: "https://x.com/BerdSoll", // full https:// urls. empty = hidden everywhere
-  pump: "",
-  dex: "",
+  pump: "https://pump.fun/coin/ynJ5yaZ1UhfrfyqdjTMoqbrmDzV725k8QqmhtpHpump",
+  dex: "https://dexscreener.com/solana/ynJ5yaZ1UhfrfyqdjTMoqbrmDzV725k8QqmhtpHpump",
   telegram: "",
 };
 
