@@ -8,14 +8,14 @@ window.BERD = {
   "t-pfp": "assets/brand/t-pfp.webp",
   "t-banner": "assets/brand/t-banner.webp",
   "t-hill": "assets/brand/t-hill.webp",
+  "wall-1600": "assets/brand/wall-1600.jpg",
   "berd": "assets/brand/berd.webp",
-  "berd-word": "assets/brand/berd-word.png",
-  "head": "assets/brand/head.png",
-  "bliss": "assets/brand/bliss.jpg",
-  "tile": "assets/brand/tile.jpg",
-  "wall-800": "assets/brand/wall-800.jpg",
   "og-1200x630": "assets/brand/og-1200x630.jpg",
-  "wall-1600": "assets/brand/wall-1600.jpg"
+  "tile": "assets/brand/tile.jpg",
+  "head": "assets/brand/head.png",
+  "berd-word": "assets/brand/berd-word.png",
+  "wall-800": "assets/brand/wall-800.jpg",
+  "bliss": "assets/brand/bliss.jpg"
  },
  "memes": [
   {

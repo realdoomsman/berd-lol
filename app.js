@@ -199,7 +199,34 @@ function applyConfig() {
   if (handle) for (const n of $$("[data-handle]")) n.textContent = "@" + handle;
   const ca = (CONFIG.ca || "").trim();
   $("#ca").value = ca || "ca: soon";
+  $("#cn-ca").textContent = ca;
   for (const n of $$("[data-when-no-ca]")) n.hidden = !!ca;
+  for (const n of $$("[data-when-ca]")) n.hidden = !ca;
+  $("#balloon p").textContent = ca ? "berd is live. tap to copy the ca." : "berd is the word. click here to read berd.txt";
+}
+
+async function copyCa(btn) {
+  const ca = (CONFIG.ca || "").trim();
+  if (!ca) { toast("no ca yet. soon."); return; }
+  const ok = await copyText(ca);
+  toast(ok ? "ca copied. heard." : "couldn't copy. select it by hand.");
+  if (ok && btn && btn.classList.contains("btn")) {
+    btn.dataset.label ||= btn.textContent;
+    btn.textContent = "copied";
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => { btn.textContent = btn.dataset.label; }, 1600);
+  }
+}
+
+// phones: the ca note sits right under the icon grid, and berd shrinks if needed so the note never covers his face
+function layoutNote() {
+  const note = $("#canote"), root = document.documentElement.style;
+  if (!PHONE.matches || note.hidden) { root.removeProperty("--note-top"); root.removeProperty("--free"); return; }
+  const top = desk.getBoundingClientRect().top;
+  const iconsBottom = Math.max(...$$(".icons .icon").filter((i) => i.offsetParent).map((i) => i.getBoundingClientRect().bottom)) - top;
+  root.setProperty("--note-top", Math.round(iconsBottom + 8) + "px");
+  const noteBottom = iconsBottom + 8 + note.offsetHeight;
+  root.setProperty("--free", Math.max(120, Math.round(desk.clientHeight - noteBottom - 10)) + "px");
 }
 
 // ------------------------------------------------------------------ windows
@@ -494,7 +521,9 @@ function balloon() {
 }
 $("#balloon").addEventListener("click", (e) => {
   $("#balloon").hidden = true;
-  if (!e.target.closest(".bl-x")) open("berd");
+  if (e.target.closest(".bl-x")) return;
+  if ((CONFIG.ca || "").trim()) copyCa();
+  else open("berd");
 });
 $("#trayberd").addEventListener("click", balloon);
 
@@ -519,11 +548,7 @@ ctx.addEventListener("click", (e) => {
 });
 
 // ------------------------------------------------------------------ how to buy
-$("[data-copy-ca]").addEventListener("click", async () => {
-  const ca = (CONFIG.ca || "").trim();
-  if (!ca) { toast("no ca yet. soon."); return; }
-  toast((await copyText(ca)) ? "ca copied. heard." : "couldn't copy. select it by hand.");
-});
+for (const b of $$("[data-copy-ca]")) b.addEventListener("click", () => { closeMenus(); copyCa(b); });
 $("#ca").addEventListener("focus", (e) => e.target.select());
 
 // ------------------------------------------------------------------ galleries + picture viewer
@@ -1110,6 +1135,9 @@ for (const i of $$("img")) i.draggable = false;
 document.addEventListener("dragstart", (e) => e.preventDefault());
 applyConfig();
 wireIcons();
+layoutNote();
+addEventListener("resize", layoutNote);
+document.fonts?.ready.then(layoutNote);
 boot();
 // the desktop never scrolls: focus() and friends can still nudge an overflow:hidden page, so snap it back
 addEventListener("scroll", () => { if (scrollX || scrollY) scrollTo(0, 0); }, { passive: true });

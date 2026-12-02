@@ -30,7 +30,7 @@
 <link rel="preload" as="image" href="assets/brand/berd.webp" fetchpriority="high">
 <link rel="preload" as="image" href="assets/brand/wall-1600.jpg" media="(min-width: 821px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/brand/wall-800.jpg" media="(max-width: 820px)" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=bd63339d">
+<link rel="stylesheet" href="style.css?v=180974c8">
 </head>
 <body>
 
@@ -88,6 +88,16 @@
     <li><button class="icon" type="button" data-exe><span class="ico"><img src="assets/brand/head.png" alt="" width="96" height="96"></span><span class="lbl">berd.exe</span></button></li>
     <li class="bin-slot"><button class="icon" type="button" data-open="bin"><span class="ico"><svg><use href="#i-bin"/></svg></span><span class="lbl">recycle bin</span></button></li>
   </ul>
+
+  <aside class="canote" id="canote" aria-label="$BERD contract address" data-when-ca hidden>
+    <div class="cn-top"><span>ca.txt</span><b>$BERD is live</b></div>
+    <code class="cn-ca" id="cn-ca"></code>
+    <div class="cn-btns">
+      <button class="btn" type="button" data-copy-ca>copy ca</button>
+      <a class="btn" data-link="pump" data-needs="pump" target="_blank" rel="noopener">buy on pump.fun</a>
+      <a class="btn" data-link="dex" data-needs="dex" target="_blank" rel="noopener">chart</a>
+    </div>
+  </aside>
 
   <!-- ============ windows (chrome is added by app.js from data-title / data-icon) ============ -->
 
@@ -306,6 +316,8 @@ the gesture
       <li><button type="button" data-open="stickers"><svg><use href="#i-folder"/></svg><span>stickers</span></button></li>
     </ul>
     <ul class="sm-right">
+      <li data-when-ca><button type="button" data-copy-ca><svg><use href="#i-txt"/></svg><span><b>copy ca</b></span></button></li>
+      <li class="sep" data-when-ca></li>
       <li><button type="button" data-open="links"><svg><use href="#i-links"/></svg><span>links</span></button></li>
       <li data-needs="x"><a data-link="x" target="_blank" rel="noopener"><svg><use href="#i-x"/></svg><span data-handle>@BerdSoll</span></a></li>
       <li data-needs="pump"><a data-link="pump" target="_blank" rel="noopener"><svg><use href="#i-pump"/></svg><span>pump.fun</span></a></li>
@@ -352,7 +364,7 @@ the gesture
 
 <noscript><div class="nojs"><p>have u heard? berd is the word.</p><p>the desktop needs javascript. <a href="https://x.com/BerdSoll">@BerdSoll</a></p></div></noscript>
 
-<script src="assets/manifest.js?v=8bc20b22"></script>
-<script src="app.js?v=f4985e09"></script>
+<script src="assets/manifest.js?v=1009c869"></script>
+<script src="app.js?v=8815b47a"></script>
 </body>
 </html>
